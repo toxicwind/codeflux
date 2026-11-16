@@ -1,6 +1,6 @@
 # Codeflux Pen
 
-> The estate's **code-generation & strategy-racing** pen. Consolidates the
+> The Pens's **code-generation & strategy-racing** pen. Consolidates the
 > codeflux / fluxling family: natural-language code transformation and
 > empirical first-passing-wins strategy racing.
 
@@ -13,7 +13,7 @@ checkouts under `products/`, each with its own repo + history.
 |---|---|---|
 | `codeflux-patchling` | `toxicwind/codeflux-patchling` | `generate_diff` / `smartapply` / `mutate` — bounded NL code transformation |
 | `codeflux-rig` | `toxicwind/codeflux-rig` | agent-loop / rig harness around patchling |
-| `code-racer` | `toxicwind/estate-projects` | race candidate strategies; first passing acceptance-test wins |
+| `code-racer` | `toxicwind/Pens-projects` | race candidate strategies; first passing acceptance-test wins |
 | `fluxling` | `toxicwind/fluxling` | consolidated product (formerly codeflux-patchling lineage) |
 
 ## Living code
