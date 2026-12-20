@@ -209,8 +209,6 @@ config/tau/reports/*.tar.gz
 config/tau/agent/auth.json.bak*
 # SSOT dirs are runtime config/state (credential-adjacent) — never committed.
 ssot/
-!config/ports.env
-!ports.env
 
 # ── Tool / agent scratch ────────────────────────────────────────────────
 .session-ses_*.md
@@ -240,6 +238,3 @@ __marimo__/
 !product/
 
 # ── Pen-specific (preserved by pens-rationalize) ──
-!ssot/ports.env
-!ssot/**
-!ssot/
