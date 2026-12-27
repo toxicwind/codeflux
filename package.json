@@ -8,5 +8,6 @@
     "check": "bunx oxlint . && bunx oxfmt --check '*.ts'",
     "lint": "bunx oxlint .",
     "readme": "bun /home/toxic/pens/toolkit/readme-gen.ts --pen codeflux"
-  }
+  },
+  "packageManager": "bun@1.5.1"
 }
